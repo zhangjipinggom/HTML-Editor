@@ -1,4 +1,9 @@
 # HTML Editor — AI 辅助 HTML 编辑器
+咋用：比较偷懒的就是把这个项目下载下来给ClaudeCode让它给你本地部署好（需要启动两个服务：代理服务器 (port 8787) 和 Vite 前端开发服务器）（[破涕为笑]，因为这里面涉及到大模型调用，需要给一下API Key(你也可以直接让大模型去setting.json用同一个)
+编辑过程：
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/ba160f55-fc39-400b-beaa-3d77ae89bff2" />
+
+
 
 一个基于 React + CodeMirror 6 的可视化 HTML 编辑器，支持**实时预览**、**点击选取元素**、**自然语言 AI 修改**，通过分离的 Node.js 代理服务器调用 Claude/OpenAI 模型。
 
